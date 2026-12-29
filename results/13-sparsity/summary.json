@@ -1,0 +1,150 @@
+{
+  "dataset": "Fashion-MNIST",
+  "rows": [
+    {
+      "fraction_pruned": 0,
+      "method": "magnitude",
+      "seed": 2026,
+      "accuracy": 0.799
+    },
+    {
+      "fraction_pruned": 0,
+      "method": "random",
+      "seed": 2026,
+      "accuracy": 0.799
+    },
+    {
+      "fraction_pruned": 0,
+      "method": "random",
+      "seed": 2027,
+      "accuracy": 0.799
+    },
+    {
+      "fraction_pruned": 0,
+      "method": "random",
+      "seed": 2028,
+      "accuracy": 0.799
+    },
+    {
+      "fraction_pruned": 0.25,
+      "method": "magnitude",
+      "seed": 2026,
+      "accuracy": 0.801
+    },
+    {
+      "fraction_pruned": 0.25,
+      "method": "random",
+      "seed": 2026,
+      "accuracy": 0.6356666666666667
+    },
+    {
+      "fraction_pruned": 0.25,
+      "method": "random",
+      "seed": 2027,
+      "accuracy": 0.713
+    },
+    {
+      "fraction_pruned": 0.25,
+      "method": "random",
+      "seed": 2028,
+      "accuracy": 0.7436666666666667
+    },
+    {
+      "fraction_pruned": 0.5,
+      "method": "magnitude",
+      "seed": 2026,
+      "accuracy": 0.8006666666666666
+    },
+    {
+      "fraction_pruned": 0.5,
+      "method": "random",
+      "seed": 2026,
+      "accuracy": 0.47
+    },
+    {
+      "fraction_pruned": 0.5,
+      "method": "random",
+      "seed": 2027,
+      "accuracy": 0.5536666666666666
+    },
+    {
+      "fraction_pruned": 0.5,
+      "method": "random",
+      "seed": 2028,
+      "accuracy": 0.5116666666666667
+    },
+    {
+      "fraction_pruned": 0.75,
+      "method": "magnitude",
+      "seed": 2026,
+      "accuracy": 0.7896666666666666
+    },
+    {
+      "fraction_pruned": 0.75,
+      "method": "random",
+      "seed": 2026,
+      "accuracy": 0.30833333333333335
+    },
+    {
+      "fraction_pruned": 0.75,
+      "method": "random",
+      "seed": 2027,
+      "accuracy": 0.18366666666666667
+    },
+    {
+      "fraction_pruned": 0.75,
+      "method": "random",
+      "seed": 2028,
+      "accuracy": 0.20433333333333334
+    },
+    {
+      "fraction_pruned": 0.9,
+      "method": "magnitude",
+      "seed": 2026,
+      "accuracy": 0.517
+    },
+    {
+      "fraction_pruned": 0.9,
+      "method": "random",
+      "seed": 2026,
+      "accuracy": 0.1
+    },
+    {
+      "fraction_pruned": 0.9,
+      "method": "random",
+      "seed": 2027,
+      "accuracy": 0.1
+    },
+    {
+      "fraction_pruned": 0.9,
+      "method": "random",
+      "seed": 2028,
+      "accuracy": 0.1
+    },
+    {
+      "fraction_pruned": 0.95,
+      "method": "magnitude",
+      "seed": 2026,
+      "accuracy": 0.367
+    },
+    {
+      "fraction_pruned": 0.95,
+      "method": "random",
+      "seed": 2026,
+      "accuracy": 0.1
+    },
+    {
+      "fraction_pruned": 0.95,
+      "method": "random",
+      "seed": 2027,
+      "accuracy": 0.1
+    },
+    {
+      "fraction_pruned": 0.95,
+      "method": "random",
+      "seed": 2028,
+      "accuracy": 0.1
+    }
+  ],
+  "notes": "One trained model, no retraining; dense tensors, not measured memory or speed."
+}
