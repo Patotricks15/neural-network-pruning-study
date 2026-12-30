@@ -1,0 +1,535 @@
+{
+  "width": 64,
+  "seed": 2028,
+  "baseline": {
+    "accuracy": 0.8497,
+    "cross_entropy": 0.4193469285964966,
+    "per_class_accuracy": {
+      "0": 0.858,
+      "1": 0.968,
+      "2": 0.717,
+      "3": 0.761,
+      "4": 0.907,
+      "5": 0.975,
+      "6": 0.507,
+      "7": 0.873,
+      "8": 0.973,
+      "9": 0.958
+    }
+  },
+  "n_train": 25000,
+  "n_test": 10000,
+  "dense_weight_bytes": 436736,
+  "rows": [
+    {
+      "fraction_pruned": 0.5,
+      "method": "magnitude",
+      "mask_seed": 2128,
+      "mask_zeros": 54592,
+      "weight_count": 109184,
+      "layer_mask_sparsity": {
+        "fc1.weight": 0.5167211294174194,
+        "fc2.weight": 0.31884765625,
+        "fc3.weight": 0.19687500596046448
+      },
+      "before": {
+        "accuracy": 0.8461,
+        "cross_entropy": 0.42130711674690247,
+        "per_class_accuracy": {
+          "0": 0.837,
+          "1": 0.962,
+          "2": 0.773,
+          "3": 0.768,
+          "4": 0.843,
+          "5": 0.982,
+          "6": 0.59,
+          "7": 0.791,
+          "8": 0.96,
+          "9": 0.955
+        }
+      },
+      "after": {
+        "accuracy": 0.8662,
+        "cross_entropy": 0.3761901259422302,
+        "per_class_accuracy": {
+          "0": 0.813,
+          "1": 0.957,
+          "2": 0.822,
+          "3": 0.87,
+          "4": 0.734,
+          "5": 0.952,
+          "6": 0.661,
+          "7": 0.938,
+          "8": 0.958,
+          "9": 0.957
+        }
+      },
+      "paired_accuracy_gain": {
+        "mean": 0.0201,
+        "test_row_bootstrap_95": [
+          0.0151,
+          0.0255
+        ]
+      }
+    },
+    {
+      "fraction_pruned": 0.5,
+      "method": "random",
+      "mask_seed": 2128,
+      "mask_zeros": 54592,
+      "weight_count": 109184,
+      "layer_mask_sparsity": {
+        "fc1.weight": 0.5004484057426453,
+        "fc2.weight": 0.4952392578125,
+        "fc3.weight": 0.4906249940395355
+      },
+      "before": {
+        "accuracy": 0.6404,
+        "cross_entropy": 1.3123626708984375,
+        "per_class_accuracy": {
+          "0": 0.974,
+          "1": 0.819,
+          "2": 0.609,
+          "3": 0.67,
+          "4": 0.776,
+          "5": 0.997,
+          "6": 0.152,
+          "7": 0.044,
+          "8": 0.838,
+          "9": 0.525
+        }
+      },
+      "after": {
+        "accuracy": 0.848,
+        "cross_entropy": 0.4230264723300934,
+        "per_class_accuracy": {
+          "0": 0.815,
+          "1": 0.956,
+          "2": 0.86,
+          "3": 0.857,
+          "4": 0.658,
+          "5": 0.939,
+          "6": 0.561,
+          "7": 0.942,
+          "8": 0.954,
+          "9": 0.938
+        }
+      },
+      "paired_accuracy_gain": {
+        "mean": 0.2076,
+        "test_row_bootstrap_95": [
+          0.1976975,
+          0.2183
+        ]
+      }
+    },
+    {
+      "fraction_pruned": 0.8,
+      "method": "magnitude",
+      "mask_seed": 2128,
+      "mask_zeros": 87347,
+      "weight_count": 109184,
+      "layer_mask_sparsity": {
+        "fc1.weight": 0.8121512532234192,
+        "fc2.weight": 0.6787109375,
+        "fc3.weight": 0.4468750059604645
+      },
+      "before": {
+        "accuracy": 0.5913,
+        "cross_entropy": 1.1539936065673828,
+        "per_class_accuracy": {
+          "0": 0.876,
+          "1": 0.884,
+          "2": 0.696,
+          "3": 0.554,
+          "4": 0.266,
+          "5": 0.998,
+          "6": 0.701,
+          "7": 0.061,
+          "8": 0.798,
+          "9": 0.079
+        }
+      },
+      "after": {
+        "accuracy": 0.8646,
+        "cross_entropy": 0.3816341161727905,
+        "per_class_accuracy": {
+          "0": 0.832,
+          "1": 0.953,
+          "2": 0.81,
+          "3": 0.898,
+          "4": 0.759,
+          "5": 0.946,
+          "6": 0.596,
+          "7": 0.954,
+          "8": 0.957,
+          "9": 0.941
+        }
+      },
+      "paired_accuracy_gain": {
+        "mean": 0.2733,
+        "test_row_bootstrap_95": [
+          0.263195,
+          0.2830025
+        ]
+      }
+    },
+    {
+      "fraction_pruned": 0.8,
+      "method": "random",
+      "mask_seed": 2128,
+      "mask_zeros": 87347,
+      "weight_count": 109184,
+      "layer_mask_sparsity": {
+        "fc1.weight": 0.8000637888908386,
+        "fc2.weight": 0.7998046875,
+        "fc3.weight": 0.792187511920929
+      },
+      "before": {
+        "accuracy": 0.1961,
+        "cross_entropy": 2.21703839302063,
+        "per_class_accuracy": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.603,
+          "3": 0.0,
+          "4": 0.118,
+          "5": 0.942,
+          "6": 0.068,
+          "7": 0.23,
+          "8": 0.0,
+          "9": 0.0
+        }
+      },
+      "after": {
+        "accuracy": 0.8093,
+        "cross_entropy": 0.5371734499931335,
+        "per_class_accuracy": {
+          "0": 0.792,
+          "1": 0.937,
+          "2": 0.773,
+          "3": 0.855,
+          "4": 0.609,
+          "5": 0.917,
+          "6": 0.467,
+          "7": 0.9,
+          "8": 0.934,
+          "9": 0.909
+        }
+      },
+      "paired_accuracy_gain": {
+        "mean": 0.6132,
+        "test_row_bootstrap_95": [
+          0.6024,
+          0.6236075
+        ]
+      }
+    },
+    {
+      "fraction_pruned": 0.9,
+      "method": "magnitude",
+      "mask_seed": 2128,
+      "mask_zeros": 98266,
+      "weight_count": 109184,
+      "layer_mask_sparsity": {
+        "fc1.weight": 0.9060008525848389,
+        "fc2.weight": 0.848388671875,
+        "fc3.weight": 0.620312511920929
+      },
+      "before": {
+        "accuracy": 0.3817,
+        "cross_entropy": 1.7590078115463257,
+        "per_class_accuracy": {
+          "0": 0.81,
+          "1": 0.355,
+          "2": 0.368,
+          "3": 0.402,
+          "4": 0.001,
+          "5": 0.999,
+          "6": 0.687,
+          "7": 0.013,
+          "8": 0.182,
+          "9": 0.0
+        }
+      },
+      "after": {
+        "accuracy": 0.8495,
+        "cross_entropy": 0.4300594627857208,
+        "per_class_accuracy": {
+          "0": 0.803,
+          "1": 0.939,
+          "2": 0.756,
+          "3": 0.886,
+          "4": 0.771,
+          "5": 0.926,
+          "6": 0.569,
+          "7": 0.945,
+          "8": 0.96,
+          "9": 0.94
+        }
+      },
+      "paired_accuracy_gain": {
+        "mean": 0.4678,
+        "test_row_bootstrap_95": [
+          0.4564,
+          0.4789025
+        ]
+      }
+    },
+    {
+      "fraction_pruned": 0.9,
+      "method": "random",
+      "mask_seed": 2128,
+      "mask_zeros": 98266,
+      "weight_count": 109184,
+      "layer_mask_sparsity": {
+        "fc1.weight": 0.9001514911651611,
+        "fc2.weight": 0.898193359375,
+        "fc3.weight": 0.8999999761581421
+      },
+      "before": {
+        "accuracy": 0.0721,
+        "cross_entropy": 2.304121494293213,
+        "per_class_accuracy": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.083,
+          "3": 0.527,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.111,
+          "8": 0.0,
+          "9": 0.0
+        }
+      },
+      "after": {
+        "accuracy": 0.7635,
+        "cross_entropy": 0.6658788323402405,
+        "per_class_accuracy": {
+          "0": 0.808,
+          "1": 0.927,
+          "2": 0.734,
+          "3": 0.852,
+          "4": 0.531,
+          "5": 0.89,
+          "6": 0.227,
+          "7": 0.86,
+          "8": 0.924,
+          "9": 0.882
+        }
+      },
+      "paired_accuracy_gain": {
+        "mean": 0.6914,
+        "test_row_bootstrap_95": [
+          0.6814975,
+          0.7001
+        ]
+      }
+    },
+    {
+      "fraction_pruned": 0.95,
+      "method": "magnitude",
+      "mask_seed": 2128,
+      "mask_zeros": 103725,
+      "weight_count": 109184,
+      "layer_mask_sparsity": {
+        "fc1.weight": 0.9528758525848389,
+        "fc2.weight": 0.930419921875,
+        "fc3.weight": 0.75
+      },
+      "before": {
+        "accuracy": 0.1977,
+        "cross_entropy": 2.120662212371826,
+        "per_class_accuracy": {
+          "0": 0.966,
+          "1": 0.001,
+          "2": 0.0,
+          "3": 0.005,
+          "4": 0.0,
+          "5": 0.987,
+          "6": 0.018,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0
+        }
+      },
+      "after": {
+        "accuracy": 0.8046,
+        "cross_entropy": 0.5850071907043457,
+        "per_class_accuracy": {
+          "0": 0.76,
+          "1": 0.918,
+          "2": 0.687,
+          "3": 0.836,
+          "4": 0.705,
+          "5": 0.899,
+          "6": 0.484,
+          "7": 0.907,
+          "8": 0.927,
+          "9": 0.923
+        }
+      },
+      "paired_accuracy_gain": {
+        "mean": 0.6069,
+        "test_row_bootstrap_95": [
+          0.5961,
+          0.6175025000000001
+        ]
+      }
+    },
+    {
+      "fraction_pruned": 0.95,
+      "method": "random",
+      "mask_seed": 2128,
+      "mask_zeros": 103725,
+      "weight_count": 109184,
+      "layer_mask_sparsity": {
+        "fc1.weight": 0.9498664736747742,
+        "fc2.weight": 0.9512939453125,
+        "fc3.weight": 0.9546874761581421
+      },
+      "before": {
+        "accuracy": 0.1002,
+        "cross_entropy": 2.308054208755493,
+        "per_class_accuracy": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 1.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.002,
+          "8": 0.0,
+          "9": 0.0
+        }
+      },
+      "after": {
+        "accuracy": 0.63,
+        "cross_entropy": 1.218543291091919,
+        "per_class_accuracy": {
+          "0": 0.775,
+          "1": 0.935,
+          "2": 0.896,
+          "3": 0.546,
+          "4": 0.0,
+          "5": 0.122,
+          "6": 0.225,
+          "7": 0.911,
+          "8": 0.952,
+          "9": 0.938
+        }
+      },
+      "paired_accuracy_gain": {
+        "mean": 0.5298,
+        "test_row_bootstrap_95": [
+          0.518695,
+          0.5407025
+        ]
+      }
+    },
+    {
+      "fraction_pruned": 0.98,
+      "method": "magnitude",
+      "mask_seed": 2128,
+      "mask_zeros": 107000,
+      "weight_count": 109184,
+      "layer_mask_sparsity": {
+        "fc1.weight": 0.982023298740387,
+        "fc2.weight": 0.9635009765625,
+        "fc3.weight": 0.8734375238418579
+      },
+      "before": {
+        "accuracy": 0.1707,
+        "cross_entropy": 2.264420747756958,
+        "per_class_accuracy": {
+          "0": 0.249,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.503,
+          "4": 0.0,
+          "5": 0.955,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0
+        }
+      },
+      "after": {
+        "accuracy": 0.6028,
+        "cross_entropy": 1.2436261177062988,
+        "per_class_accuracy": {
+          "0": 0.444,
+          "1": 0.889,
+          "2": 0.502,
+          "3": 0.305,
+          "4": 0.34,
+          "5": 0.872,
+          "6": 0.436,
+          "7": 0.851,
+          "8": 0.622,
+          "9": 0.767
+        }
+      },
+      "paired_accuracy_gain": {
+        "mean": 0.4321,
+        "test_row_bootstrap_95": [
+          0.4202,
+          0.4438025
+        ]
+      }
+    },
+    {
+      "fraction_pruned": 0.98,
+      "method": "random",
+      "mask_seed": 2128,
+      "mask_zeros": 107000,
+      "weight_count": 109184,
+      "layer_mask_sparsity": {
+        "fc1.weight": 0.979890763759613,
+        "fc2.weight": 0.98193359375,
+        "fc3.weight": 0.971875011920929
+      },
+      "before": {
+        "accuracy": 0.1042,
+        "cross_entropy": 2.308816432952881,
+        "per_class_accuracy": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.046,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.996,
+          "8": 0.0,
+          "9": 0.0
+        }
+      },
+      "after": {
+        "accuracy": 0.3236,
+        "cross_entropy": 2.105740547180176,
+        "per_class_accuracy": {
+          "0": 0.0,
+          "1": 0.836,
+          "2": 0.0,
+          "3": 0.516,
+          "4": 0.0,
+          "5": 0.344,
+          "6": 0.594,
+          "7": 0.946,
+          "8": 0.0,
+          "9": 0.0
+        }
+      },
+      "paired_accuracy_gain": {
+        "mean": 0.2194,
+        "test_row_bootstrap_95": [
+          0.2109,
+          0.227605
+        ]
+      }
+    }
+  ]
+}

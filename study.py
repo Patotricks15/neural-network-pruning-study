@@ -53,11 +53,10 @@ def predict(model: FashionNet, x: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
         return model(inputs).argmax(dim=1).numpy(), model.hidden(inputs).numpy()
 
 
-def prune(model: FashionNet, fraction: float, method: str, seed: int) -> FashionNet:
+def pruning_masks(model: FashionNet, fraction: float, method: str, seed: int) -> list[torch.Tensor]:
     if not 0 <= fraction <= 1 or method not in {"magnitude", "random"}:
         raise ValueError("Invalid pruning condition")
-    result = copy.deepcopy(model)
-    weights = [param for name, param in result.named_parameters() if name.endswith("weight")]
+    weights = [param for name, param in model.named_parameters() if name.endswith("weight")]
     flat = torch.cat([weight.detach().flatten() for weight in weights])
     n = int(round(len(flat) * fraction))
     if method == "magnitude":
@@ -67,11 +66,21 @@ def prune(model: FashionNet, fraction: float, method: str, seed: int) -> Fashion
     mask = torch.ones_like(flat)
     mask[order[:n]] = 0
     offset = 0
+    masks = []
+    for weight in weights:
+        size = weight.numel()
+        masks.append(mask[offset:offset + size].reshape_as(weight))
+        offset += size
+    return masks
+
+
+def prune(model: FashionNet, fraction: float, method: str, seed: int) -> FashionNet:
+    result = copy.deepcopy(model)
+    weights = [param for name, param in result.named_parameters() if name.endswith("weight")]
+    masks = pruning_masks(model, fraction, method, seed)
     with torch.no_grad():
-        for weight in weights:
-            size = weight.numel()
-            weight.mul_(mask[offset:offset + size].reshape_as(weight))
-            offset += size
+        for weight, mask in zip(weights, masks, strict=True):
+            weight.mul_(mask)
     return result
 
 

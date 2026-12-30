@@ -1,0 +1,35 @@
+{
+  "widths": [
+    64,
+    128
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "fractions": [
+    0.5,
+    0.8,
+    0.9,
+    0.95,
+    0.98
+  ],
+  "methods": [
+    "magnitude",
+    "random"
+  ],
+  "n_train": 25000,
+  "n_test": 10000,
+  "data_seed": 2026,
+  "threads": 3,
+  "epochs": 10,
+  "fine_epochs": 2,
+  "dataset_sha256": {
+    "fashion-train.parquet": "a5769a70af055b15ada8bd3dad9057557554fdd30e17cba45e7ef0f8bf79c5bb",
+    "fashion-test.parquet": "fb36d8b5b74a491bce99357dcee62a32d347a356ea2a35d1c9057e7a7435ca5a"
+  },
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "torch": "2.15.0+cpu"
+}
